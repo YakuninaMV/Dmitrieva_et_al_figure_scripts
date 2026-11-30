@@ -2,7 +2,7 @@
 
 This is a code-only export prepared for publication supplementary material. It contains the Python scripts identified in the working figure directory as generating or processing data for Figures 1–5, plus the small FASTA/CSV configuration files required by the Figure 5B workflow.
 
-Raw Excel workbooks, microscopy images, generated results, local run metadata, virtual environments, cached packages, and test files containing machine-specific paths are intentionally not included. Add the approved raw-data files separately if the journal or repository requires full rerunnability.
+Raw Excel workbooks, microscopy images, generated results, local run metadata, virtual environments, cached packages, and test files with machine-specific paths are intentionally excluded. 
 
 ## Figure-to-script map
 

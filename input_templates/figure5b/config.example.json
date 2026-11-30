@@ -1,0 +1,17 @@
+{
+  "order": ["5", "7", "3", "6"],
+  "width_mm": 175,
+  "height_mm": 62,
+  "font_size": 9,
+  "residue_font_size": 8.5,
+  "font_family": "DejaVu Sans",
+  "mono_family": "DejaVu Sans Mono",
+  "colors": {
+    "conserved": "#CBE6DF",
+    "associated": "#A6CEC3",
+    "substitution": "#F2DFD5",
+    "neutral": "#F0F0F0",
+    "gap": "#FFFFFF",
+    "text": "#223137"
+  }
+}
